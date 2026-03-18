@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "railsupgrade",
+	"version": "${version}",
+	"name": "Rails Upgrade",
+	"description": "This mod adds new and better rails to your Minecraft world!",
+	"authors": [
+		"OurTrain"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/our-train/rails-upgrade-1.21"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/railsupgrade/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.ourtrain.railsupgrade.RailsUpgrade"
+		],
+		"fabric-datagen": [
+			"net.ourtrain.railsupgrade.RailsUpgradeDataGenerator"
+		],
+		"client" : [
+			"net.ourtrain.railsupgrade.RailsUpgradeClient"
+
+		]
+	},
+	"mixins": [
+		"railsupgrade.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
